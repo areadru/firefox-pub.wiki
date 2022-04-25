@@ -1,0 +1,3 @@
+Welcome to the firefox-pub wiki!
+
+Pure Unofficial Build (PUB) of Mozilla Firefox releases.
